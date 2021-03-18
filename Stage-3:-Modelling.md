@@ -12,14 +12,27 @@ How should the data be split for training and testing?
 
 What loss function should be used?
 
+* RMSE
 
 What kind of cross-validation should be used or should it be used at all?
 
+* Time series cross validation?
 
 Which features should I include?
 
+* Wind Speed
+* Hour of day (Binary variable, 24 columns)
+* Day of Week (Treat statutory holidays as weekend, weekday vs weekend)
+* Temperature (Binned, [>0,0,10,20,30,30+])
+* Precipitation (Binary)
 
 Aside from Linear Regression which we learned in CIV1498, should I try other regression models from Scikit-Learn?
 
+* Linear
 
 How should the model be evaluated/tested and presented to stakeholders?
+
+* How impactful each variables were to the model? (T-student, significance)
+* 2019, present it as a model for a "normal" year
+* What the model be used for
+* Predict number of bikes they need (capacity), staffing, cost, anticipated revenue
