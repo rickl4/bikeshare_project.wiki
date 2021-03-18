@@ -1,4 +1,4 @@
-3. Modelling: Lastly, the city would like you to develop a simple model for predicting hourly demand, which would help the city better allocate resources and manage the load on their system. As an example, here is a possible linear model you could implement:
+Lastly, the city would like you to develop a simple model for predicting hourly demand, which would help the city better allocate resources and manage the load on their system. As an example, here is a possible linear model you could implement:
 
 Number of Hourly Riders = theta_0 + theta_1 * Month + theta_2 * Day + theta_3 * Hour + theta_4 * Temperature + theta_5 * Humidity + theta_6 * Holiday
 
