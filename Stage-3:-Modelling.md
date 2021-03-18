@@ -11,7 +11,15 @@ How should the data be split for training and testing?
 * 70 - 15 - 15
 
 What loss function should be used?
+
+
 What kind of cross-validation should be used or should it be used at all?
+
+
 Which features should I include?
+
+
 Aside from Linear Regression which we learned in CIV1498, should I try other regression models from Scikit-Learn?
+
+
 How should the model be evaluated/tested and presented to stakeholders?
