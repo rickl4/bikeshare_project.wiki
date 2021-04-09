@@ -12,10 +12,12 @@ Stage 2: 6 Minutes
 
 * Behavioural (Weather) 1.5 Minutes (Ali)
 * Temporal (Time of Day/Year) 1.5 Minutes (Ali)
-* Spatial 1.5 Minutes (Rick)
+* Spatial 1 Minutes Part 1 (Ali_
+* Spatial 1 Minute Part 2 (Rick)
 * Routing 1.5 Minutes (Rick)
 
 
 
 Stage 3: 3 Minutes
-
+ 
+* Modelling (Jim)
